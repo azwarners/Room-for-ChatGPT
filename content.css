@@ -44,3 +44,11 @@ html.seltaroom-on.seltaroom-composer-styled .seltaroom-composer-inner>*,html.sel
 html.seltaroom-on.seltaroom-rounded [data-message-author-role="assistant"].seltaroom-message-surface code:not(pre code),html.seltaroom-on.seltaroom-rounded [data-turn="assistant"].seltaroom-message-surface code:not(pre code){color:#3f3540!important;background:color-mix(in srgb,var(--sr-accent) 14%,white)!important;border:1px solid color-mix(in srgb,var(--sr-accent) 20%,white)!important;border-radius:5px;padding:2px 5px}
 html.seltaroom-on.seltaroom-composer-styled .seltaroom-composer-inner{--text-primary:#514a52;--text-secondary:#6f6770;--text-tertiary:#8b828b;color:#514a52!important}
 html.seltaroom-on.seltaroom-composer-styled .seltaroom-composer-inner #prompt-textarea,html.seltaroom-on.seltaroom-composer-styled .seltaroom-composer-inner button:not([data-testid="send-button"]),html.seltaroom-on.seltaroom-composer-styled .seltaroom-composer-inner button:not([data-testid="send-button"]) *{color:#514a52!important}
+
+/* Keep Room backgrounds visible behind the newer ChatGPT app shell. */
+html.seltaroom-on #root [class*="bg-(--app-color-background-shell)"] {
+    background-color: transparent !important;
+}
+html.seltaroom-on #root [class*="before:bg-surface"]::before {
+    background: transparent !important;
+}
